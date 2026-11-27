@@ -85,4 +85,4 @@ An internet connection is needed once so the icons can load.
 
 ## Author
 
-Made by **Your Name**
+Made by **Rakesh Sharma**
